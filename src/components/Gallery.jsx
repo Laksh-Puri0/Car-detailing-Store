@@ -121,7 +121,7 @@ export default function GallerySection() {
       <div className="relative z-10 mx-auto w-full max-w-6xl px-4 sm:px-6 md:px-8">
         {/* Heading */}
         <motion.div {...headingMotion} className="mb-8 text-center md:mb-10">
-          <h2 className="text-[28px] font-extrabold leading-tight text-slate-900 sm:text-4xl md:text-5xl">
+          <h2 className="text-2xl font-extrabold leading-tight text-slate-900 sm:text-3xl md:text-3xl">
             Our <span className="text-red-600">Work Gallery</span>
           </h2>
           <p className="mx-auto mt-3 max-w-2xl text-[15px] leading-relaxed text-slate-600 sm:text-base">

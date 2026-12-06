@@ -44,6 +44,11 @@ const sections = [
       "If you provide contact information, we may use it to respond to your inquiries, provide requested information, communicate about appointments, or provide information related to services you have requested. Where permitted by applicable law, we may also send promotional communications. You may unsubscribe from promotional communications where an unsubscribe option is provided.",
   },
   {
+    heading: "SMS / Text Messaging",
+    text:
+      "If you opt in to text messages through the consent checkbox on our website, you agree to receive SMS messages from DetailRank Media on behalf of Royal Touch Auto Detailing about appointment confirmations, appointment reminders, quote follow-ups, and customer service updates. Message frequency varies. Message and data rates may apply. Reply STOP to opt out at any time; reply HELP for help. Consent is not a condition of purchase. No mobile information will be shared with third parties or affiliates for marketing or promotional purposes. Text messaging originator opt-in data and consent will not be shared with any third parties, except service providers that help us deliver the messages.",
+  },
+  {
     heading: "Data Security",
     text:
       "We take reasonable steps to protect personal information against unauthorized access, use, alteration, or disclosure. However, no website or electronic transmission can be guaranteed to be completely secure.",
@@ -73,13 +78,13 @@ const sections = [
 export default function PrivacyPolicyPage() {
   return (
     <main className="bg-slate-50 text-slate-800">
-      <div className="mx-auto max-w-5xl px-4 py-16 sm:px-6 lg:px-8">
-        <div className="mb-8 flex items-center justify-between gap-4">
+      <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6 sm:py-16 lg:px-8">
+        <div className="mb-8 flex flex-wrap items-center justify-between gap-4">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-red-600">
               Royal Touch Auto Detailing
             </p>
-            <h1 className="mt-3 text-4xl font-black tracking-tight text-slate-900">
+            <h1 className="mt-3 text-2xl font-black sm:text-3xl md:text-3xl tracking-tight text-slate-900">
               Privacy Policy
             </h1>
           </div>
@@ -91,23 +96,23 @@ export default function PrivacyPolicyPage() {
           </Link>
         </div>
 
-        <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
-          <p className="mb-8 text-base leading-7 text-slate-600">
+        <div className="rounded-3xl border border-slate-200 bg-white p-4 shadow-sm sm:p-6 md:p-8">
+          <p className="mb-8 text-sm leading-6 text-slate-600 sm:text-base sm:leading-7">
             Royal Touch Auto Detailing respects your privacy and is committed to protecting the personal information you provide when you visit our website, contact us, request a quote, or book our services.
           </p>
 
           {sections.map((section) => (
             <section key={section.heading} className="mb-8 last:mb-0">
-              <h2 className="mb-3 text-2xl font-bold text-slate-900">
+              <h2 className="mb-2 text-lg font-bold sm:mb-3 sm:text-xl md:text-xl text-slate-900">
                 {section.heading}
               </h2>
-              <p className="text-base leading-7 text-slate-600">{section.text}</p>
+              <p className="text-sm leading-6 text-slate-600 sm:text-base sm:leading-7">{section.text}</p>
             </section>
           ))}
 
           <div className="mt-10 rounded-2xl bg-red-50 p-5">
-            <h2 className="text-xl font-bold text-slate-900">Contact</h2>
-            <p className="mt-2 text-base leading-7 text-slate-600">
+            <h2 className="text-lg font-bold text-slate-900 sm:text-xl">Contact</h2>
+            <p className="mt-2 text-sm leading-6 text-slate-600 sm:text-base sm:leading-7">
               If you have questions about this Privacy Policy or how your information is handled, please contact Royal Touch Auto Detailing through the contact information provided on our website.
             </p>
           </div>

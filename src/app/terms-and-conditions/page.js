@@ -84,6 +84,11 @@ const sections = [
       "Unless otherwise stated, content on the Royal Touch Auto Detailing website, including text, photographs, logos, graphics, and branding, is owned by or licensed to Royal Touch Auto Detailing. Content may not be reproduced, distributed, modified, or commercially used without permission, except where permitted by law.",
   },
   {
+    heading: "SMS Terms",
+    text:
+      "Program name: Royal Touch Auto Detailing Text Updates, sent by DetailRank Media on behalf of Royal Touch Auto Detailing. Messages cover appointment confirmations, appointment reminders, quote follow-ups, and customer service updates. Message frequency varies. Message and data rates may apply. Reply STOP to cancel at any time; you will receive one confirmation message and no further messages. Reply HELP for help. Carriers are not liable for delayed or undelivered messages. Consent is not a condition of purchase. See our Privacy Policy for how your information is handled.",
+  },
+  {
     heading: "Privacy",
     text:
       "Our collection and use of personal information is described in our Privacy Policy.",
@@ -98,13 +103,13 @@ const sections = [
 export default function TermsAndConditionsPage() {
   return (
     <main className="bg-slate-50 text-slate-800">
-      <div className="mx-auto max-w-5xl px-4 py-16 sm:px-6 lg:px-8">
-        <div className="mb-8 flex items-center justify-between gap-4">
+      <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6 sm:py-16 lg:px-8">
+        <div className="mb-8 flex flex-wrap items-center justify-between gap-4">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-red-600">
               Royal Touch Auto Detailing
             </p>
-            <h1 className="mt-3 text-4xl font-black tracking-tight text-slate-900">
+            <h1 className="mt-3 text-2xl font-black sm:text-3xl md:text-3xl tracking-tight text-slate-900">
               Terms & Conditions
             </h1>
           </div>
@@ -116,23 +121,23 @@ export default function TermsAndConditionsPage() {
           </Link>
         </div>
 
-        <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
-          <p className="mb-8 text-base leading-7 text-slate-600">
+        <div className="rounded-3xl border border-slate-200 bg-white p-4 shadow-sm sm:p-6 md:p-8">
+          <p className="mb-8 text-sm leading-6 text-slate-600 sm:text-base sm:leading-7">
             These Terms and Conditions apply to the use of the Royal Touch Auto Detailing website and the purchase or use of our car detailing services. By using our website, requesting information, booking an appointment, or using our services, you agree to these Terms and Conditions.
           </p>
 
           {sections.map((section) => (
             <section key={section.heading} className="mb-8 last:mb-0">
-              <h2 className="mb-3 text-2xl font-bold text-slate-900">
+              <h2 className="mb-2 text-lg font-bold sm:mb-3 sm:text-xl md:text-xl text-slate-900">
                 {section.heading}
               </h2>
-              <p className="text-base leading-7 text-slate-600">{section.text}</p>
+              <p className="text-sm leading-6 text-slate-600 sm:text-base sm:leading-7">{section.text}</p>
             </section>
           ))}
 
           <div className="mt-10 rounded-2xl bg-red-50 p-5">
-            <h2 className="text-xl font-bold text-slate-900">Contact</h2>
-            <p className="mt-2 text-base leading-7 text-slate-600">
+            <h2 className="text-lg font-bold text-slate-900 sm:text-xl">Contact</h2>
+            <p className="mt-2 text-sm leading-6 text-slate-600 sm:text-base sm:leading-7">
               If you have questions about these Terms and Conditions, please contact Royal Touch Auto Detailing through the contact information provided on our website.
             </p>
           </div>

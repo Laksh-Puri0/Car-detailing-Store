@@ -251,7 +251,7 @@ export default function Reviews() {
           viewport={{ once: true, margin: "-80px" }}
           className="mb-8 text-center md:mb-10"
         >
-          <h2 className="text-[28px] font-extrabold leading-tight tracking-tight text-slate-900 sm:text-4xl md:text-5xl">
+          <h2 className="text-2xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-3xl md:text-3xl">
             What Our <span className="text-red-600">Clients Say</span>
           </h2>
           <p className="mx-auto mt-3 max-w-2xl text-[15px] leading-relaxed text-slate-600 sm:text-base">

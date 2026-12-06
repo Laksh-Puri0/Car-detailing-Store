@@ -97,7 +97,7 @@ export default function FAQ() {
         <div className="mb-12 text-center">
     
 
-          <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+          <h2 className="mt-4 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-[28px]">
             Frequently Asked Questions
           </h2>
 

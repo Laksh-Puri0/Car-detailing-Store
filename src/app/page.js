@@ -2,6 +2,7 @@
 import React from "react";
 import dynamic from "next/dynamic";
 import Footer from "@/components/Footer";
+import SmsOptIn from "@/components/SmsOptIn";
 
 const Banner = dynamic(() => import("@/components/Banner"), {
   ssr: false,
@@ -49,6 +50,7 @@ export default function Page() {
       <Banner />
       <Services />
       <Calendly />
+      <SmsOptIn />
       <FAQ />
       <Reviews />
       <Gallery />

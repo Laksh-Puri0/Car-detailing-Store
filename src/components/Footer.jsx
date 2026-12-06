@@ -2,7 +2,7 @@
 
 import React, { useCallback } from "react";
 import Link from "next/link";
-import { Facebook, Instagram, Phone } from "lucide-react";
+import { Facebook, Instagram } from "lucide-react";
 import { SiTiktok } from "react-icons/si";
 
 /**
@@ -54,14 +54,6 @@ export default function Footer() {
                 Premium Interior & Exterior Detailing. Showroom Level Shine Everywhere.
               </p>
 
-              <a
-                href="tel:+17187501481"
-                className="mt-5 inline-flex items-center gap-2 rounded-full border border-red-200 bg-white px-4 py-2 text-sm font-semibold text-red-700 transition hover:border-red-300 hover:bg-red-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-red-300"
-                aria-label="Call Royal Touch Auto Detailing"
-              >
-                <Phone className="h-4 w-4" />
-                +1 718-750-1481
-              </a>
             </div>
 
             <nav className="md:col-span-3">

@@ -168,7 +168,7 @@ export default function Services() {
             viewport={{ once: true, margin: "-80px" }}
             className="text-center sm:text-left"
           >
-            <h2 className="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+            <h2 className="text-2xl font-extrabold tracking-tight text-slate-900 sm:text-[28px]">
               Our <span className="text-red-600">Royal Services</span>
             </h2>
             <p className="mt-2 max-w-2xl text-slate-600">

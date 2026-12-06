@@ -48,10 +48,10 @@ export default function CallToAction() {
           transition={{ duration: reduceMotion ? 0.2 : 0.6 }}
           className="text-center"
         >
-          <h2 className="mx-auto max-w-3xl text-3xl font-extrabold leading-tight sm:text-4xl md:text-5xl">
+          <h2 className="mx-auto max-w-3xl text-2xl font-extrabold leading-tight sm:text-3xl md:text-3xl">
             Ready for a <span className="text-red-500">Royal-Level Shine</span>?
           </h2>
-          <p className="mx-auto mt-4 max-w-2xl text-base text-gray-300 sm:text-lg">
+          <p className="mx-auto mt-4 max-w-2xl text-base text-gray-300 sm:text-base">
             Book your premium auto detailing now. Interior, exterior, or the
             full Royal package — we’ll revive that showroom glow.
           </p>
@@ -73,13 +73,6 @@ export default function CallToAction() {
             Book Your Appointment
           </button>
 
-          <a
-            href="tel:+17187501481"
-            className="inline-flex w-full items-center justify-center rounded-full bg-white/10 px-7 py-3 text-sm font-semibold text-white backdrop-blur transition hover:bg-white/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40 sm:w-auto md:text-base"
-            aria-label="Call Royal Touch Auto Detailing"
-          >
-            📞 Call: +1 718-750-1481
-          </a>
         </motion.div>
 
         {/* Trust row */}

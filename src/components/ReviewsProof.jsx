@@ -148,7 +148,7 @@ export default function ReviewsShowcase() {
           transition={{ duration: reduceMotion ? 0.2 : 0.45 }}
           className="mb-8 text-center md:mb-10"
         >
-          <h2 className="text-[28px] font-extrabold leading-tight text-slate-900 sm:text-4xl">
+          <h2 className="text-2xl font-extrabold leading-tight text-slate-900 sm:text-[28px]">
             What Our <span className="text-red-600">Clients Say</span>
           </h2>
           <p className="mx-auto mt-3 max-w-2xl text-[15px] leading-relaxed text-slate-600 sm:text-base">

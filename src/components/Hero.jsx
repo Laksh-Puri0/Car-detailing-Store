@@ -144,11 +144,11 @@ export default function Hero() {
           {...fadeInLeft}
           className="space-y-6 text-center text-white md:text-left"
         >
-          <h1 className="text-4xl font-extrabold leading-tight sm:text-5xl">
+          <h1 className="text-3xl font-extrabold leading-tight sm:text-4xl lg:text-4xl">
             Experience <span className="text-red-500">Royal-Level Shine</span> —
             Premium Auto Detailing You Deserve
           </h1>
-          <p className="mx-auto max-w-xl text-base text-gray-200 sm:text-lg md:mx-0">
+          <p className="mx-auto max-w-xl text-base text-gray-200 sm:text-base md:mx-0">
             At{" "}
             <span className="font-semibold text-white">
               Royal Touch Auto Detailing
@@ -164,12 +164,6 @@ export default function Hero() {
               className="inline-flex items-center justify-center rounded-full bg-red-600 px-7 py-3 text-sm font-semibold text-white shadow-lg transition-colors hover:bg-red-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-red-300 md:text-base"
             >
               Book Your Appointment
-            </a>
-            <a
-              href="tel:+17187501481"
-              className="inline-flex items-center justify-center rounded-full bg-white/10 px-7 py-3 text-sm font-semibold text-white backdrop-blur transition hover:bg-white/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/50 md:text-base"
-            >
-              📞 Call: +1 718-750-1481
             </a>
           </div>
         </motion.div>

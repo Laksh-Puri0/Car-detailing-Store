@@ -69,7 +69,7 @@ export default function BannerOffer({ seconds = 600 }) {
         <div className="flex flex-col items-center justify-between gap-5 rounded-2xl border border-white/20 bg-white/10 p-5 text-white shadow-[0_10px_30px_-12px_rgba(0,0,0,0.45)] backdrop-blur-md sm:flex-row sm:gap-6">
           {/* Left: Copy */}
           <div className="text-center sm:text-left">
-            <h3 className="text-xl font-extrabold leading-tight sm:text-2xl md:text-3xl">
+            <h3 className="text-lg font-extrabold leading-tight sm:text-xl md:text-xl">
               Limited-Time Offer:{" "}
               <span className="underline decoration-white/60">30% OFF</span>
             </h3>

@@ -73,11 +73,11 @@ export default function About() {
           {...fadeUp}
           className="mx-auto mb-10 max-w-3xl text-center sm:mb-12"
         >
-          <h2 className="text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl md:text-5xl">
+          <h2 className="text-2xl font-extrabold tracking-tight text-gray-900 sm:text-3xl md:text-3xl">
             About{" "}
             <span className="text-red-600">Royal Touch Auto Detailing</span>
           </h2>
-          <p className="mt-3 text-base text-gray-600 sm:text-lg">
+          <p className="mt-3 text-base text-gray-600 sm:text-base">
             Where precision meets passion — redefining car-care excellence.
           </p>
         </motion.div>
@@ -93,7 +93,7 @@ export default function About() {
           {/* Text column */}
           <motion.div
             {...fadeUp}
-            className="md:col-span-7 lg:col-span-8 space-y-5 text-gray-700 leading-relaxed text-base sm:text-lg"
+            className="md:col-span-7 lg:col-span-8 space-y-5 text-gray-700 leading-relaxed text-base sm:text-base"
           >
             <p>
               At{" "}
