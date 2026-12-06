@@ -9,23 +9,18 @@ const Banner = dynamic(() => import("@/components/Banner"), {
   loading: () => <SectionSkeleton height={400} />,
 });
 const Services = dynamic(() => import("@/components/Services"), {
-  ssr: false,
   loading: () => <SectionSkeleton height={400} />,
 });
 const Gallery = dynamic(() => import("@/components/Gallery"), {
-  ssr: false,
   loading: () => <SectionSkeleton height={500} />,
 });
 const Reviews = dynamic(() => import("@/components/Reviews"), {
-  ssr: false,
   loading: () => <SectionSkeleton height={400} />,
 });
 const Calendly = dynamic(() => import("@/components/Calendly"), {
-  ssr: false,
   loading: () => <SectionSkeleton height={400} />,
 });
 const FAQ = dynamic(() => import("@/components/FAQ's"), {
-  ssr: false,
   loading: () => <SectionSkeleton height={400} />,
 });
 

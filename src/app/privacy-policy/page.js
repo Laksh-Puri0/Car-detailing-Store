@@ -3,6 +3,7 @@ import Footer from "@/components/Footer";
 
 export const metadata = {
   title: "Privacy Policy",
+  alternates: { canonical: "/privacy-policy" },
   description:
     "Privacy policy for Royal Touch Auto Detailing, including how we collect, use, store and protect customer information.",
 };

@@ -61,7 +61,6 @@ const GoogleG = ({ className = "h-5 w-5" }) => (
 function ReviewCard({ review, i }) {
   return (
     <motion.li
-      id="reviews"
       custom={i}
       variants={cardStagger}
       initial="hidden"

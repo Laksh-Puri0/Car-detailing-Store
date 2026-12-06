@@ -136,7 +136,7 @@ export default function Services() {
   }, []);
 
   const scrollToCalendly = () => {
-    document.getElementById("calendly").scrollIntoView({
+    document.getElementById("calendly")?.scrollIntoView({
       behavior: "smooth",
       block: "start",
     });

@@ -2,6 +2,7 @@ import Link from "next/link";
 import Footer from "@/components/Footer";
 
 export const metadata = {
+  alternates: { canonical: "/terms-and-conditions" },
   title: "Terms & Conditions",
   description:
     "Terms and conditions for using the Royal Touch Auto Detailing website and booking their detailing services.",

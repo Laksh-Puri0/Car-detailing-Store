@@ -48,9 +48,7 @@ export const metadata = {
     siteName: "Royal Touch Auto Detailing",
     images: [
       {
-        url: "/Images/og-royal.jpg", // replace with your best 1200x630 image
-        width: 1200,
-        height: 630,
+        url: "/Images/detailing1.jpg", // replace with your best 1200x630 image
         alt: "Royal Touch Auto Detailing — Toronto",
       },
     ],
@@ -63,16 +61,15 @@ export const metadata = {
       "Royal Touch Auto Detailing | Toronto Interior & Exterior Car Detailing",
     description:
       "Premium car detailing in Toronto & GTA. Deep clean, polish and long-lasting protection. Book online today.",
-    images: ["/Images/og-royal.jpg"],
+    images: ["/Images/detailing1.jpg"],
     creator: "@royal_touch.auto.detailing",
   },
   alternates: {
-    canonical: SITE_URL,
+    canonical: "/",
   },
   robots: {
     index: true,
     follow: true,
-    nocache: true,
     googleBot: {
       index: true,
       follow: true,
@@ -86,11 +83,16 @@ export const metadata = {
     shortcut: "/favicon/favicon.ico",
     apple: "/favicon/apple-touch-icon.png",
   },
+  category: "Automotive",
+};
+
+export const viewport = {
+  width: "device-width",
+  initialScale: 1,
   themeColor: [
     { media: "(prefers-color-scheme: dark)", color: "#0b0b0b" },
     { color: "#ffffff" },
   ],
-  category: "Automotive",
 };
 
 export default function RootLayout({ children }) {
@@ -99,7 +101,7 @@ export default function RootLayout({ children }) {
     "@type": "AutoWash",
     name: "Royal Touch Auto Detailing",
     url: SITE_URL,
-    image: `${SITE_URL}/Images/og-royal.jpg`,
+    image: `${SITE_URL}/Images/detailing1.jpg`,
     areaServed: ["Toronto", "GTA", "Ontario"],
     address: {
       "@type": "PostalAddress",
@@ -155,16 +157,8 @@ export default function RootLayout({ children }) {
           crossOrigin=""
         />
         <link rel="preconnect" href="https://calendly.com" crossOrigin="" />
-        <link rel="preconnect" href="https://www.youtube.com" crossOrigin="" />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin=""
-        />
         <link rel="dns-prefetch" href="https://assets.calendly.com" />
         <link rel="dns-prefetch" href="https://calendly.com" />
-        {/* Canonical (extra safety if middleware alters paths) */}
-        <link rel="canonical" href={SITE_URL} />
         {/* JSON-LD: Local Business + WebSite */}
         <script
           type="application/ld+json"
