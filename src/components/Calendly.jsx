@@ -23,7 +23,7 @@ export default function Calendly() {
         {/* Heading */}
         <div className="mx-auto mb-10 max-w-3xl text-center">
           <span className="inline-flex rounded-full bg-red-50 px-4 py-2 text-xs font-semibold tracking-wide text-red-600 uppercase">
-            Book A Free Consultation
+            BOOK YOUR CAR DETAIL
           </span>
 {/* 
           <h2 className="mt-4 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-[28px]">
